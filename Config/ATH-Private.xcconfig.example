@@ -1,0 +1,2 @@
+// Copy this file to ATH-Private.xcconfig and replace the placeholder locally.
+ATH_HMAC_SECRET = REPLACE_WITH_64_CHARACTER_HMAC_SECRET
